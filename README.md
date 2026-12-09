@@ -99,3 +99,17 @@ Run these from the `language-visualization` folder:
 | `npm run lint`    | Runs the linter (Oxlint)                                          |
 
 See the [app README](language-visualization/README.md) for how the code is organized.
+
+## Project website
+
+The project website is a static page in the [`docs/`](docs/) folder: `index.html`, `styles.css` and the screenshots in `docs/images/`. It needs no build step. To preview it, open `docs/index.html` in a browser.
+
+It's published with GitHub Pages:
+
+1. Commit the `docs/` folder and push it to the `main` branch.
+2. On GitHub, open the repository's **Settings**, then **Pages** in the sidebar.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Under **Branch**, choose `main` and the `/docs` folder, then select **Save**.
+5. After a minute or two, the site is live at https://ucla-cs188-fall26.github.io/language-learning-visualization/. The Pages settings show the address once it's deployed.
+
+Changing the site after that only takes a push to `main`; GitHub redeploys it automatically.

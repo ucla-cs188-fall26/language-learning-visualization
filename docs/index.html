@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Map</title>
+  <meta name="description" content="Word Map shows language learners how similar words differ in formality, tone and context, and which one fits their situation.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Word Map</a>
+      <nav aria-label="Sections">
+        <a href="#research">Research</a>
+        <a href="#sketches">Sketches</a>
+        <a href="#system">System</a>
+        <a href="#prototypes">Prototypes</a>
+        <a href="#goals">Design goals</a>
+        <a href="#demo">Demo</a>
+        <a href="#findings">Findings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>See how similar words differ before you use one.</h1>
+          <p class="lede">Word Map is a tool for language learners. Search an English word, pick the meaning you intend, and see the words for it in your target language laid out by formality and emotion, with notes on which ones fit your situation.</p>
+          <div class="statement">
+            <h2>Problem statement</h2>
+            <p>Language learners know that similar words are not always interchangeable and that context can change meaning, but their language tools return direct translations and synonyms that don’t show how the words differ in meaning and use.</p>
+          </div>
+          <div class="statement">
+            <h2>Technical insight</h2>
+            <p>Word choice can be reformulated as comparing related words along dimensions of meaning and use (formality, tone, context), so the system can show how similar words differ and which best fits a given situation.</p>
+          </div>
+        </div>
+        <figure class="shot hero-shot">
+          <a href="images/word-map.png" target="_blank" rel="noopener"><img src="images/word-map.png" alt="Word Map showing Spanish words for 'sad' placed on a chart from more formal to less formal and from neutral to emotional. Words that suit talking to a boss are marked with a check, and the selected word apenado/a is explained in a side panel." width="2096" height="1590"></a>
+          <figcaption>Spanish words for “sad” (as in feeling unhappy), with the situation set to talking to a boss.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="research" class="band">
+      <div class="wrap">
+        <h2 class="section-title">User research</h2>
+        <div class="facts">
+          <div>
+            <h3>Who we talked to</h3>
+            <p>Our research participants were primarily undergraduate college students and master’s students.</p>
+          </div>
+          <div>
+            <h3>How</h3>
+            <p>Semi-structured interviews, conducted over Zoom and in person.</p>
+          </div>
+        </div>
+        <div class="quotes">
+          <blockquote>
+            <p>“If you can understand the context around the other words in a sentence, and what the subject of a sentence is, it’s a lot easier to figure out and grasp what a word might mean.”</p>
+            <footer>Emily, UCLA 4th year</footer>
+          </blockquote>
+          <blockquote>
+            <p>“There are lots of ways of saying what you’re trying to say, and that’s where I get lost.”</p>
+            <footer>Kimmy, UCLA 4th year</footer>
+          </blockquote>
+          <blockquote>
+            <p>“I could learn the raw definition of a word just based off of something like Google. Type in the word definition and could learn that definition alone, but usually I think it’s pretty difficult to learn the exact context in that sense if you’re not familiar with the language.”</p>
+            <footer>Jaewon, UCLA 3rd year, on using Google Translate to learn a new word</footer>
+          </blockquote>
+          <blockquote>
+            <p>“Korean can be complicated because a certain context can drastically change what you’re looking at because of how certain word structures change the outcome of what you’re seeing in a sentence [...] so adaptive ways of learning are pretty big nowadays.”</p>
+            <footer>Jaewon, UCLA 3rd year</footer>
+          </blockquote>
+          <blockquote>
+            <p>“One thing that helps a lot is associating words with each other. It helps me learn it and regurgitate it better.”</p>
+            <footer>Alexis, UCLA 4th year</footer>
+          </blockquote>
+          <blockquote>
+            <p>“Looking for how to use that word in context, like in a sentence, helps me to remember it better in the future.”</p>
+            <footer>Alexis, UCLA 4th year</footer>
+          </blockquote>
+          <blockquote>
+            <p>“I can recall some instances where I’ve learned a vocab word and then I’ve forgotten it within the span of a couple weeks.”</p>
+            <footer>Ryan</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="sketches" class="band band-alt">
+      <div class="wrap">
+        <h2 class="section-title">Sketches and storyboards</h2>
+        <p class="section-lede">Two storyboards of how a learner would use Word Map. Select a sketch to see it full size.</p>
+        <div class="gallery">
+          <figure class="shot sketch">
+            <a href="images/storyboard-1.jpg" target="_blank" rel="noopener"><img src="images/storyboard-1.jpg" alt="Hand-drawn storyboard, core scenario 1: a friend texts 'what should we have for dinner?' The learner wants to reply in Mandarin for practice but wonders which word for chicken is natural for texting. They search 'chicken' in Word Map, which asks whether they mean the animal, the meat or scared, and whether they're talking to a friend or a boss. A quadrant map and word panel show the options, the learner picks the word marked as the best fit with its use case, and sends the reply." width="2000" height="1334" loading="lazy"></a>
+            <figcaption><strong>Core scenario 1: replying to a friend in Mandarin.</strong> A friend asks what to have for dinner. The learner wants to answer “chicken” naturally in a text, so Word Map asks which meaning they intend (the animal, the meat, or scared) and who they’re talking to, then shows the options on a quadrant map and recommends the best fit.</figcaption>
+          </figure>
+          <figure class="shot sketch">
+            <a href="images/storyboard-2.jpg" target="_blank" rel="noopener"><img src="images/storyboard-2.jpg" alt="Hand-drawn storyboard, scenario 2: a learner watching a show in French hears an unfamiliar word and wonders what it means. Google Translate gives a translation, but they still wonder whether the word has more meanings and when else it would be used. In Word Map, the word appears as a core word connected to three synonyms, with a 'use when' explanation, and the learner realizes what the character meant." width="2000" height="1269" loading="lazy"></a>
+            <figcaption><strong>Scenario 2: understanding a word heard in a French show.</strong> Google Translate gives a translation but leaves the learner wondering whether the word has other meanings and when else it’s used. Word Map shows the word connected to its synonyms with a “use when” explanation, so the learner understands what the character meant.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="system" class="band">
+      <div class="wrap">
+        <h2 class="section-title">The final system</h2>
+        <p class="section-lede">Every word map, explanation and example is generated by Claude for the word and meaning the learner picks. The app works in 16 languages.</p>
+        <ol class="steps">
+          <li>
+            <div class="step-text">
+              <h3>Search and pick a meaning</h3>
+              <p>The learner types an English word. Because one English word can have several meanings, the system first asks which one they have in mind, and can also ask who they’re talking to.</p>
+            </div>
+            <figure class="shot"><a href="images/senses.png" target="_blank" rel="noopener"><img src="images/senses.png" alt="The search box with the word 'sad', and a list of its meanings to choose from, such as feeling unhappy and pitiful." width="2096" height="482" loading="lazy"></a></figure>
+          </li>
+          <li>
+            <div class="step-text">
+              <h3>Explore the word map</h3>
+              <p>Related words sit on two axes, formality and emotion, so their differences are visible at a glance. Picking a situation marks the words that fit it, and selecting a word explains its nuance and why it sits where it does.</p>
+            </div>
+            <figure class="shot"><a href="images/proto-v1-map.png" target="_blank" rel="noopener"><img src="images/proto-v1-map.png" alt="The word map: Spanish words for sad placed by formality and emotion, with good fits for the chosen situation marked with a check." width="1460" height="1020" loading="lazy"></a></figure>
+          </li>
+          <li>
+            <div class="step-text">
+              <h3>Compare 2 or 3 words</h3>
+              <p>A side-by-side comparison gives a “use this when” line, example sentences with translations and common pairings for each word, tailored to the chosen situation.</p>
+            </div>
+            <figure class="shot"><a href="images/compare.png" target="_blank" rel="noopener"><img src="images/compare.png" alt="A comparison of triste, apenado/a and dolido/a, each with advice on when to use it, example sentences and common pairings." width="2096" height="2032" loading="lazy"></a></figure>
+          </li>
+          <li>
+            <div class="step-text">
+              <h3>Build a personal map</h3>
+              <p>Saved words collect in My Map, grouped around the English meaning the learner found them from, so vocabulary connects across searches over time.</p>
+            </div>
+            <figure class="shot"><a href="images/my-map.png" target="_blank" rel="noopener"><img src="images/my-map.png" alt="My Spanish map: saved words grouped in circles around two meanings of sad, with details about the selected word triste." width="2096" height="1102" loading="lazy"></a></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="prototypes" class="band band-alt">
+      <div class="wrap">
+        <h2 class="section-title">Parallel prototypes</h2>
+        <p class="section-lede">Users at our demo day liked the graphs, but some were unsure what the overlap in My Map meant, and how to read the formality and emotion axes together. We built two alternatives of the word map and My Map, and tested all three versions side by side. Select a screenshot to see it full size.</p>
+        <div class="protos">
+          <article class="proto chosen">
+            <p class="badge">Chosen</p>
+            <h3>1. Quadrant map</h3>
+            <p>Words on a two-axis chart of formality and emotion. In My Map, each English meaning is a circle around its words.</p>
+            <figure class="shot"><a href="images/prototype-1.png" target="_blank" rel="noopener"><img src="images/prototype-1.png" alt="Version 1. Top: Mandarin words for bat (the flying animal) on a two-axis chart, with 蝙蝠 biānfú marked as a good fit and 飞鼠 and 夜燕 faded as poor fits. Bottom: My Map with two overlapping circles, one around the words saved for bat and one around 没出息 saved for sad (pathetic, lame)." width="948" height="1228" loading="lazy"></a><figcaption>Word map (top) and My Map (bottom)</figcaption></figure>
+          </article>
+          <article class="proto">
+            <h3>2. Labeled connections</h3>
+            <p>My Map drops the overlapping circles and labels each connection, saying what meaning two words share and how they differ.</p>
+            <figure class="shot"><a href="images/prototype-2.png" target="_blank" rel="noopener"><img src="images/prototype-2.png" alt="Version 2 My Map: the bat words are linked by labels reading both mean flying animal, same meaning as 蝙蝠, and 没出息 sits separately under its meaning, sad (pathetic, lame)." width="1132" height="570" loading="lazy"></a><figcaption>My Map</figcaption></figure>
+          </article>
+          <article class="proto">
+            <h3>3. One dimension at a time</h3>
+            <p>Two separate scales, “How formal?” and “How emotional?”, replace the 2D chart, so each position means just one thing.</p>
+            <figure class="shot"><a href="images/prototype-3.png" target="_blank" rel="noopener"><img src="images/prototype-3.png" alt="Version 3 word map: the bat words on two separate scales, one from more formal to less formal and one from neutral to emotional, with 蝙蝠 marked as a good fit." width="1030" height="706" loading="lazy"></a><figcaption>Word map</figcaption></figure>
+          </article>
+        </div>
+        <div class="decision">
+          <h3>Why we kept the original design</h3>
+          <p>The version we ended up building was our original design. We felt the new ideas were useful in some ways, but didn’t accomplish the original idea of our tool.</p>
+          <p>One tester, Mathew, compared idea 2 to reading a dictionary or googling the difference between words: the graph feels less like a visualization when the connections between words are written out. Both testers agreed that idea 3 added visual clutter and took away from the experience.</p>
+          <p>The two-axis design was simple enough that everyone we’ve demoed it to has understood it, so we didn’t need to simplify it to the one-axis version.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals" class="band">
+      <div class="wrap">
+        <h2 class="section-title">Design goals</h2>
+        <div class="goals">
+          <article class="goal">
+            <h3>Goal 1: Let users visualize connections between words</h3>
+            <h4>How the system reflects it</h4>
+            <p>Instead of a plain list of definitions and synonyms, the system shows relationships between words. Placing words on a two-dimensional map helps users see how one word differs from a similar word in meaning, tone or formality.</p>
+            <h4>Where it falls short</h4>
+            <p>The system has only one type of visualization. We drew inspiration from a variety of data visualizations and networks, but had difficulty implementing them. In the future, we could add other kinds of visualizations, since learners use many different visual methods to support their learning.</p>
+          </article>
+          <article class="goal">
+            <h3>Goal 2: Help users better understand their word choices</h3>
+            <h4>How the system reflects it</h4>
+            <ul>
+              <li><strong>Clarification checks.</strong> Before showing any translations, the system asks which meaning the user has in mind and who they’ll be speaking to, so its output matches what the user actually means.</li>
+              <li><strong>More than a translation.</strong> It shows several words, each with its definition, nuance and recommended situations.</li>
+              <li><strong>A spectrum to compare on.</strong> Words sit on a scale from more to less formal, so they can be compared directly.</li>
+            </ul>
+            <p>Together, these give users a holistic understanding of the words they’re learning, not just a definition.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="band band-alt">
+      <div class="wrap">
+        <h2 class="section-title">Demo</h2>
+        <p class="section-lede">A 2-minute walkthrough of the core scenario.</p>
+        <div class="video">
+          <iframe src="https://drive.google.com/file/d/1Wkw1YnmL93R7HvlwrOnD9ZQTvx3az9Fp/preview" title="Word Map demo video" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="video-link">If the video doesn’t load, <a href="https://drive.google.com/file/d/1Wkw1YnmL93R7HvlwrOnD9ZQTvx3az9Fp/view">watch it on Google Drive</a>.</p>
+      </div>
+    </section>
+
+    <section id="findings" class="band">
+      <div class="wrap findings">
+        <div>
+          <h2 class="section-title">Usability test findings</h2>
+          <p>The word map isn’t equally clear to every user. For example, some users didn’t realize right away that words in the same colored group were also closer in meaning.</p>
+        </div>
+        <div>
+          <h2 class="section-title">What we would change next</h2>
+          <p>Add more explanation to the graph, so users can tell what positions and colors mean without being told.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Word Map · UCLA CS 188, Fall 2026 · <a href="https://github.com/ucla-cs188-fall26/language-learning-visualization">Source code on GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>
