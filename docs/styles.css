@@ -365,20 +365,6 @@ blockquote footer {
   margin-bottom: 1rem;
 }
 
-.goal h4 {
-  font-size: 0.9375rem;
-  color: var(--accent);
-  margin: 1.25rem 0 0.375rem;
-}
-
-.goal ul {
-  padding-left: 1.25rem;
-  margin: 0 0 0.75rem;
-}
-
-.goal li {
-  margin-bottom: 0.5rem;
-}
 
 /* Demo */
 
@@ -405,10 +391,13 @@ blockquote footer {
 
 /* Findings */
 
-.findings {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(1.5rem, 4vw, 3rem);
+.findings-text {
+  max-width: 72ch;
+}
+
+.quote-context {
+  font-size: 0.875rem;
+  color: var(--muted);
 }
 
 .site-footer {
@@ -423,8 +412,7 @@ blockquote footer {
 @media (max-width: 900px) {
   .hero-grid,
   .steps li,
-  .goals,
-  .findings {
+  .goals {
     grid-template-columns: minmax(0, 1fr);
   }
 
