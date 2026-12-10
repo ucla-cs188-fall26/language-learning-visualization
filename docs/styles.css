@@ -149,11 +149,6 @@ h1 {
   margin-bottom: 1rem;
 }
 
-.lede {
-  font-size: 1.125rem;
-  color: var(--muted);
-  margin-bottom: 1.5rem;
-}
 
 .statement {
   border-left: 3px solid var(--accent);
@@ -187,11 +182,6 @@ h1 {
   margin-bottom: 1rem;
 }
 
-.section-lede {
-  max-width: 68ch;
-  color: var(--muted);
-  margin-bottom: 1.75rem;
-}
 
 .shot {
   margin: 0;
